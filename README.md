@@ -110,7 +110,7 @@ The organizer relationship (`users` to `events`) is separate from attendance. An
 
 ## 5. ERD
 
-**Diagram:** [<ERD_LINK>](https://drawsql.app/teams/mortuja/diagrams/eventhive)
+**Diagram:** https://drawsql.app/teams/mortuja/diagrams/eventhive
 
 The layout was arranged with `users` at the top and `events` and `bookings` below, so connectors do not cross. Each relationship is labelled at both ends (`1` and `N`), and the diagram is shared with view access. The diagram shows field names, data types, keys and constraints. Rules that a diagram cannot show are written in a note on the canvas.
 
@@ -142,7 +142,7 @@ All four queries are in [`queries.sql`](queries.sql), in order, each labelled wi
 
 ## 8. Viva Video
 
-**Recording:** <VIVA_LINK>
+**Recording:** https://drive.google.com/drive/folders/1iDK6AhHdNCugB_3LbbJwBQ4jQ1Ai0zbm
 
 ---
 
